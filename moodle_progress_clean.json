@@ -46,7 +46,7 @@
       "id": 24,
       "name": "Manual de seguridad 2026",
       "enrolled": 106,
-      "completed": 33,
+      "completed": 34,
       "activities_count": 5
     },
     "25": {
@@ -67,28 +67,28 @@
       "id": 31,
       "name": "Seguridad de las personas 2026",
       "enrolled": 96,
-      "completed": 31,
+      "completed": 32,
       "activities_count": 3
     },
     "32": {
       "id": 32,
       "name": "Seguridad física 2026",
       "enrolled": 96,
-      "completed": 26,
+      "completed": 27,
       "activities_count": 3
     },
     "33": {
       "id": 33,
       "name": "Evaluación respuesta ante emergencias y terrorismo 2026",
       "enrolled": 96,
-      "completed": 24,
+      "completed": 25,
       "activities_count": 4
     },
     "35": {
       "id": 35,
       "name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
-      "enrolled": 1,
-      "completed": 0,
+      "enrolled": 2,
+      "completed": 1,
       "activities_count": 16
     }
   },
@@ -6882,18 +6882,18 @@
           "course_id": 23,
           "course_name": "Seguridad de los procesos Logísticos 2026",
           "total_activities": 3,
-          "completed_activities": 0,
-          "progress_pct": 0.0,
+          "completed_activities": 2,
+          "progress_pct": 66.7,
           "is_completed": false,
           "completed_date": "",
           "activities": {
             "Introducción": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-11-30 15:52:59"
             },
             "Video Seguridad de los Procesos Logísticos": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-11-30 15:53:12"
             },
             "Evaluación Seguridad de los procesos logísticos": {
               "status": "No finalizado",
@@ -6907,8 +6907,8 @@
           "total_activities": 5,
           "completed_activities": 4,
           "progress_pct": 80.0,
-          "is_completed": false,
-          "completed_date": "",
+          "is_completed": true,
+          "completed_date": "2026-11-30 13:00:23",
           "activities": {
             "Video caracterización del proceso": {
               "status": "Finalizado",
@@ -6927,8 +6927,8 @@
               "date": "2026-11-30 10:58:45"
             },
             "Evaluación Manual de seguridad": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-11-30 13:00:09"
             }
           }
         },
@@ -7430,22 +7430,22 @@
           "course_id": 31,
           "course_name": "Seguridad de las personas 2026",
           "total_activities": 3,
-          "completed_activities": 0,
-          "progress_pct": 0.0,
-          "is_completed": false,
-          "completed_date": "",
+          "completed_activities": 2,
+          "progress_pct": 66.7,
+          "is_completed": true,
+          "completed_date": "2026-11-30 13:34:50",
           "activities": {
             "Video Seguridad de las personas parte 1": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-11-30 12:58:32"
             },
             "Video Seguridad de las personas parte 2": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-11-30 13:16:51"
             },
             "Evaluación seguridad de las personas": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-11-30 13:34:21"
             }
           }
         },
@@ -7453,22 +7453,22 @@
           "course_id": 32,
           "course_name": "Seguridad física 2026",
           "total_activities": 3,
-          "completed_activities": 0,
-          "progress_pct": 0.0,
-          "is_completed": false,
-          "completed_date": "",
+          "completed_activities": 2,
+          "progress_pct": 66.7,
+          "is_completed": true,
+          "completed_date": "2026-11-30 14:35:39",
           "activities": {
             "Video Seguridad física P1": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-11-30 13:43:30"
             },
             "Video seguridad física P2": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-11-30 14:04:53"
             },
             "¡Evalúa lo aprendido!": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-11-30 14:33:40"
             }
           }
         },
@@ -7478,8 +7478,8 @@
           "total_activities": 4,
           "completed_activities": 3,
           "progress_pct": 75.0,
-          "is_completed": false,
-          "completed_date": "",
+          "is_completed": true,
+          "completed_date": "2026-11-30 12:48:41",
           "activities": {
             "Video parte I": {
               "status": "Finalizado",
@@ -7494,8 +7494,8 @@
               "date": "2026-11-30 11:53:08"
             },
             "Evaluación respuesta ante situaciones emergencia, amenazas y terrorismo": {
-              "status": "No finalizado",
-              "date": "1969-12-31 19:00:00"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-11-30 12:47:24"
             }
           }
         }
@@ -20815,14 +20815,14 @@
           "course_id": 32,
           "course_name": "Seguridad física 2026",
           "total_activities": 3,
-          "completed_activities": 0,
-          "progress_pct": 0.0,
+          "completed_activities": 1,
+          "progress_pct": 33.3,
           "is_completed": false,
           "completed_date": "",
           "activities": {
             "Video Seguridad física P1": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-11-30 17:40:37"
             },
             "Video seguridad física P2": {
               "status": "No finalizado",
@@ -28268,26 +28268,26 @@
         }
       }
     },
-    "erodriguezm2@ulagrancolombia.edu.com": {
-      "name": "Edwin David Rodríguez Monsalve",
-      "email": "erodriguezm2@ulagrancolombia.edu.com",
+    "walter.prs27@gmail.com": {
+      "name": "Walter Sleider Poveda Rojas",
+      "email": "walter.prs27@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 0,
-          "progress_pct": 0.0,
+          "completed_activities": 2,
+          "progress_pct": 12.5,
           "is_completed": false,
           "completed_date": "",
           "activities": {
             "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-11-30 16:52:22"
             },
             "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-11-30 17:01:47"
             },
             "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
               "status": "No finalizado",
@@ -28344,6 +28344,87 @@
             "¿ Tienes algo que reportar?": {
               "status": "No finalizado",
               "date": ""
+            }
+          }
+        }
+      }
+    },
+    "erodriguezm2@ulagrancolombia.edu.com": {
+      "name": "Edwin David Rodríguez Monsalve",
+      "email": "erodriguezm2@ulagrancolombia.edu.com",
+      "courses": {
+        "35": {
+          "course_id": 35,
+          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
+          "total_activities": 16,
+          "completed_activities": 11,
+          "progress_pct": 68.8,
+          "is_completed": true,
+          "completed_date": "2026-11-30 17:33:02",
+          "activities": {
+            "Contratista: ¡Bienvenid@ a Alianza Team!": {
+              "status": "Finalizado",
+              "date": "2026-11-30 14:07:45"
+            },
+            "Lección 1. Seguridad y Salud en el Trabajo": {
+              "status": "Finalizado",
+              "date": "2026-11-30 14:42:54"
+            },
+            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
+              "status": "Finalizado",
+              "date": "2026-11-30 15:05:03"
+            },
+            "Anexo 2: Condición Subestándar": {
+              "status": "Finalizado",
+              "date": "2026-11-30 15:11:14"
+            },
+            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
+              "status": "Finalizado",
+              "date": "2026-11-30 15:15:55"
+            },
+            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-11-30 15:34:31"
+            },
+            "Presentación Sistema de Gestión Ambiental": {
+              "status": "Finalizado",
+              "date": "2026-11-30 15:52:31"
+            },
+            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-11-30 16:06:07"
+            },
+            "Presentación Protección de recursos": {
+              "status": "Finalizado",
+              "date": "2026-11-30 16:18:30"
+            },
+            "Evaluación: Inducción Protección de Recursos": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-11-30 16:36:43"
+            },
+            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
+              "status": "Finalizado",
+              "date": "2026-11-30 16:54:04"
+            },
+            "BPA Y BPM En la inocuidad alimentaria": {
+              "status": "Finalizado",
+              "date": "2026-11-30 16:54:42"
+            },
+            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-11-30 17:12:13"
+            },
+            "Presentacion de 5&#039;S contratistas": {
+              "status": "Finalizado",
+              "date": "2026-11-30 17:14:36"
+            },
+            "Evaluación programa 5'S": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-11-30 17:30:58"
+            },
+            "¿ Tienes algo que reportar?": {
+              "status": "Finalizado",
+              "date": "2026-11-30 17:32:53"
             }
           }
         }
