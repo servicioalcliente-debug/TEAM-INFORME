@@ -46,7 +46,7 @@
       "id": 24,
       "name": "Manual de seguridad 2026",
       "enrolled": 106,
-      "completed": 34,
+      "completed": 35,
       "activities_count": 5
     },
     "25": {
@@ -81,14 +81,14 @@
       "id": 33,
       "name": "Evaluación respuesta ante emergencias y terrorismo 2026",
       "enrolled": 96,
-      "completed": 25,
+      "completed": 26,
       "activities_count": 4
     },
     "35": {
       "id": 35,
       "name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
-      "enrolled": 24,
-      "completed": 4,
+      "enrolled": 25,
+      "completed": 7,
       "activities_count": 16
     }
   },
@@ -21137,30 +21137,30 @@
           "course_id": 24,
           "course_name": "Manual de seguridad 2026",
           "total_activities": 5,
-          "completed_activities": 0,
-          "progress_pct": 0.0,
-          "is_completed": false,
-          "completed_date": "",
+          "completed_activities": 4,
+          "progress_pct": 80.0,
+          "is_completed": true,
+          "completed_date": "2026-12-03 19:19:09",
           "activities": {
             "Video caracterización del proceso": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 19:00:15"
             },
             "Manual de seguridad parte 1": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 19:04:01"
             },
             "Manual de seguridad parte 2": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 19:05:06"
             },
             "Manual de seguridad parte 3": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 19:05:14"
             },
             "Evaluación Manual de seguridad": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 19:17:37"
             }
           }
         },
@@ -21252,26 +21252,26 @@
           "course_id": 33,
           "course_name": "Evaluación respuesta ante emergencias y terrorismo 2026",
           "total_activities": 4,
-          "completed_activities": 0,
-          "progress_pct": 0.0,
-          "is_completed": false,
-          "completed_date": "",
+          "completed_activities": 3,
+          "progress_pct": 75.0,
+          "is_completed": true,
+          "completed_date": "2026-12-03 18:55:55",
           "activities": {
             "Video parte I": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 17:59:44"
             },
             "Video parte II": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 18:09:04"
             },
             "Video Parte III": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 18:24:56"
             },
             "Evaluación respuesta ante situaciones emergencia, amenazas y terrorismo": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 18:48:43"
             }
           }
         }
@@ -28438,10 +28438,10 @@
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 10,
-          "progress_pct": 62.5,
-          "is_completed": false,
-          "completed_date": "",
+          "completed_activities": 8,
+          "progress_pct": 50.0,
+          "is_completed": true,
+          "completed_date": "2026-12-03 18:19:17",
           "activities": {
             "Contratista: ¡Bienvenid@ a Alianza Team!": {
               "status": "Finalizado",
@@ -28468,24 +28468,24 @@
               "date": "2026-12-03 05:58:52"
             },
             "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado",
-              "date": "2026-12-03 06:06:06"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:06:27"
             },
             "Evaluación: Inducción al Sistema de Gestión Ambiental": {
               "status": "Finalizado (ha alcanzado la califiación de aprobado)",
               "date": "2026-12-03 06:16:44"
             },
             "Presentación Protección de recursos": {
-              "status": "Finalizado",
-              "date": "2026-12-03 06:20:52"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:05:13"
             },
             "Evaluación: Inducción Protección de Recursos": {
               "status": "Finalizado (ha alcanzado la califiación de aprobado)",
               "date": "2026-12-03 06:35:40"
             },
             "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado",
-              "date": "2026-12-03 10:32:59"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:07:21"
             },
             "BPA Y BPM En la inocuidad alimentaria": {
               "status": "Finalizado",
@@ -28500,12 +28500,12 @@
               "date": "2026-12-03 14:02:38"
             },
             "Evaluación programa 5'S": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 18:18:32"
             },
             "¿ Tienes algo que reportar?": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 18:24:15"
             }
           }
         }
@@ -28843,10 +28843,10 @@
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 5,
-          "progress_pct": 31.2,
-          "is_completed": false,
-          "completed_date": "",
+          "completed_activities": 8,
+          "progress_pct": 50.0,
+          "is_completed": true,
+          "completed_date": "2026-12-03 19:27:01",
           "activities": {
             "Contratista: ¡Bienvenid@ a Alianza Team!": {
               "status": "Finalizado",
@@ -28873,44 +28873,44 @@
               "date": "2026-12-03 14:06:12"
             },
             "Presentación Sistema de Gestión Ambiental": {
-              "status": "No finalizado",
-              "date": "1969-12-31 19:00:00"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:32:45"
             },
             "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:42:03"
             },
             "Presentación Protección de recursos": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:46:28"
             },
             "Evaluación: Inducción Protección de Recursos": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 18:51:51"
             },
             "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 19:09:32"
             },
             "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 19:11:11"
             },
             "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 19:18:47"
             },
             "Presentacion de 5&#039;S contratistas": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 19:19:02"
             },
             "Evaluación programa 5'S": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 19:26:31"
             },
             "¿ Tienes algo que reportar?": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado",
+              "date": "2026-12-03 19:26:56"
             }
           }
         }
@@ -28924,10 +28924,10 @@
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 5,
-          "progress_pct": 31.2,
-          "is_completed": false,
-          "completed_date": "",
+          "completed_activities": 8,
+          "progress_pct": 50.0,
+          "is_completed": true,
+          "completed_date": "2026-12-03 22:27:07",
           "activities": {
             "Contratista: ¡Bienvenid@ a Alianza Team!": {
               "status": "Finalizado",
@@ -28950,8 +28950,89 @@
               "date": "2026-12-03 13:59:24"
             },
             "Evaluación Inducción Seguridad y Salud en el Trabajo": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 14:11:38"
+            },
+            "Presentación Sistema de Gestión Ambiental": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:33:57"
+            },
+            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:42:11"
+            },
+            "Presentación Protección de recursos": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:49:24"
+            },
+            "Evaluación: Inducción Protección de Recursos": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:51:42"
+            },
+            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 22:11:25"
+            },
+            "BPA Y BPM En la inocuidad alimentaria": {
+              "status": "Finalizado",
+              "date": "2026-12-03 22:11:40"
+            },
+            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 22:19:16"
+            },
+            "Presentacion de 5&#039;S contratistas": {
+              "status": "Finalizado",
+              "date": "2026-12-03 22:19:37"
+            },
+            "Evaluación programa 5'S": {
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 22:25:58"
+            },
+            "¿ Tienes algo que reportar?": {
+              "status": "Finalizado",
+              "date": "2026-12-03 22:27:01"
+            }
+          }
+        }
+      }
+    },
+    "marco.diaz@talsa.com.co": {
+      "name": "Marco Antonio Diaz Bonilla",
+      "email": "marco.diaz@talsa.com.co",
+      "courses": {
+        "35": {
+          "course_id": 35,
+          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
+          "total_activities": 16,
+          "completed_activities": 0,
+          "progress_pct": 0.0,
+          "is_completed": false,
+          "completed_date": "",
+          "activities": {
+            "Contratista: ¡Bienvenid@ a Alianza Team!": {
               "status": "No finalizado",
-              "date": "1969-12-31 19:00:00"
+              "date": ""
+            },
+            "Lección 1. Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 2: Condición Subestándar": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
             },
             "Presentación Sistema de Gestión Ambiental": {
               "status": "No finalizado",
@@ -28997,9 +29078,9 @@
         }
       }
     },
-    "marco.diaz@talsa.com.co": {
-      "name": "Marco Antonio Diaz Bonilla",
-      "email": "marco.diaz@talsa.com.co",
+    "jennygomez@atcalsas.com": {
+      "name": "Jenny Marcela Gómez Sepúlveda",
+      "email": "jennygomez@atcalsas.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -29410,8 +29491,8 @@
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 11,
-          "progress_pct": 68.8,
+          "completed_activities": 8,
+          "progress_pct": 50.0,
           "is_completed": true,
           "completed_date": "2026-12-01 11:43:04",
           "activities": {
@@ -29440,24 +29521,24 @@
               "date": "2026-12-01 10:29:40"
             },
             "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado",
-              "date": "2026-12-01 10:46:31"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:06:27"
             },
             "Evaluación: Inducción al Sistema de Gestión Ambiental": {
               "status": "Finalizado (ha alcanzado la califiación de aprobado)",
               "date": "2026-12-01 10:52:43"
             },
             "Presentación Protección de recursos": {
-              "status": "Finalizado",
-              "date": "2026-12-01 10:59:38"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:05:13"
             },
             "Evaluación: Inducción Protección de Recursos": {
               "status": "Finalizado (ha alcanzado la califiación de aprobado)",
               "date": "2026-12-01 11:14:38"
             },
             "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado",
-              "date": "2026-12-01 11:25:22"
+              "status": "Finalizado (no ha alcanzado la calificación de aprobado)",
+              "date": "2026-12-03 16:07:21"
             },
             "BPA Y BPM En la inocuidad alimentaria": {
               "status": "Finalizado",
@@ -29517,16 +29598,16 @@
               "date": "2026-12-02 17:24:16"
             },
             "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 15:10:07"
             },
             "Presentación Sistema de Gestión Ambiental": {
-              "status": "No finalizado",
-              "date": ""
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 17:09:10"
             },
             "Evaluación: Inducción al Sistema de Gestión Ambiental": {
               "status": "No finalizado",
-              "date": ""
+              "date": "1969-12-31 19:00:00"
             },
             "Presentación Protección de recursos": {
               "status": "No finalizado",
@@ -29572,8 +29653,8 @@
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 11,
-          "progress_pct": 68.8,
+          "completed_activities": 8,
+          "progress_pct": 50.0,
           "is_completed": true,
           "completed_date": "2026-11-30 17:33:02",
           "activities": {
@@ -29602,24 +29683,24 @@
               "date": "2026-11-30 15:34:31"
             },
             "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado",
-              "date": "2026-11-30 15:52:31"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:06:27"
             },
             "Evaluación: Inducción al Sistema de Gestión Ambiental": {
               "status": "Finalizado (ha alcanzado la califiación de aprobado)",
               "date": "2026-11-30 16:06:07"
             },
             "Presentación Protección de recursos": {
-              "status": "Finalizado",
-              "date": "2026-11-30 16:18:30"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:05:13"
             },
             "Evaluación: Inducción Protección de Recursos": {
               "status": "Finalizado (ha alcanzado la califiación de aprobado)",
               "date": "2026-11-30 16:36:43"
             },
             "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado",
-              "date": "2026-11-30 16:54:04"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:07:21"
             },
             "BPA Y BPM En la inocuidad alimentaria": {
               "status": "Finalizado",
@@ -30139,8 +30220,8 @@
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 11,
-          "progress_pct": 68.8,
+          "completed_activities": 8,
+          "progress_pct": 50.0,
           "is_completed": true,
           "completed_date": "2026-12-03 11:27:01",
           "activities": {
@@ -30169,24 +30250,24 @@
               "date": "2026-12-03 09:35:52"
             },
             "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado",
-              "date": "2026-12-03 10:12:56"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:06:27"
             },
             "Evaluación: Inducción al Sistema de Gestión Ambiental": {
               "status": "Finalizado (ha alcanzado la califiación de aprobado)",
               "date": "2026-12-03 10:43:49"
             },
             "Presentación Protección de recursos": {
-              "status": "Finalizado",
-              "date": "2026-12-03 10:52:30"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:05:13"
             },
             "Evaluación: Inducción Protección de Recursos": {
               "status": "Finalizado (ha alcanzado la califiación de aprobado)",
               "date": "2026-12-03 10:57:35"
             },
             "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado",
-              "date": "2026-12-03 11:06:04"
+              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
+              "date": "2026-12-03 16:07:21"
             },
             "BPA Y BPM En la inocuidad alimentaria": {
               "status": "Finalizado",
