@@ -87,8 +87,8 @@
     "35": {
       "id": 35,
       "name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
-      "enrolled": 25,
-      "completed": 9,
+      "enrolled": 23,
+      "completed": 1,
       "activities_count": 16
     }
   },
@@ -28291,9 +28291,9 @@
         }
       }
     },
-    "lafanador90@hotmail.com": {
-      "name": "LAURA MELISSA AFANADOR RODRIGUEZ",
-      "email": "lafanador90@hotmail.com",
+    "carlosalvarado.iga20@gmail.com": {
+      "name": "CARLOS FERNANDO ALVARADO",
+      "email": "Carlosalvarado.iga20@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -28372,9 +28372,9 @@
         }
       }
     },
-    "edgar.barragan@talsa.com.co": {
-      "name": "Edgar Orlean Barragan Duran",
-      "email": "edgar.barragan@talsa.com.co",
+    "iecingenieriatecviec13@gmail.com": {
+      "name": "FAUSTO ALBERTO ARANGO MANTILLA",
+      "email": "iecingenieriatecviec13@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -28453,90 +28453,9 @@
         }
       }
     },
-    "andrex246813579@gmail.com": {
-      "name": "ANDRES FELIPE BERNAL BENAVIDEZ",
-      "email": "andrex246813579@gmail.com",
-      "courses": {
-        "35": {
-          "course_id": 35,
-          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
-          "total_activities": 16,
-          "completed_activities": 8,
-          "progress_pct": 50.0,
-          "is_completed": true,
-          "completed_date": "2026-12-03 18:19:17",
-          "activities": {
-            "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "Finalizado",
-              "date": "2026-12-03 05:23:07"
-            },
-            "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-03 05:31:09"
-            },
-            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-03 05:40:48"
-            },
-            "Anexo 2: Condición Subestándar": {
-              "status": "Finalizado",
-              "date": "2026-12-03 05:43:44"
-            },
-            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
-              "status": "Finalizado",
-              "date": "2026-12-03 05:45:49"
-            },
-            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 05:58:52"
-            },
-            "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:06:27"
-            },
-            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 06:16:44"
-            },
-            "Presentación Protección de recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:05:13"
-            },
-            "Evaluación: Inducción Protección de Recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 06:35:40"
-            },
-            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:07:21"
-            },
-            "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "Finalizado",
-              "date": "2026-12-03 10:33:42"
-            },
-            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 14:02:00"
-            },
-            "Presentacion de 5&#039;S contratistas": {
-              "status": "Finalizado",
-              "date": "2026-12-03 14:02:38"
-            },
-            "Evaluación programa 5'S": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 18:18:32"
-            },
-            "¿ Tienes algo que reportar?": {
-              "status": "Finalizado",
-              "date": "2026-12-03 18:24:15"
-            }
-          }
-        }
-      }
-    },
-    "jorgeluisboomanaya27@gmail.com": {
-      "name": "Jorge Luis Boom Anaya",
-      "email": "jorgeluisboomanaya27@gmail.com",
+    "iecingenieriatecvie17@gmail.com": {
+      "name": "MARTIN BARRAGAN PINILLA",
+      "email": "iecingenieriatecvie17@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -28615,90 +28534,9 @@
         }
       }
     },
-    "jdavidbricenop@gmail.com": {
-      "name": "Jairo David Briceño Pinilla",
-      "email": "jdavidbricenop@gmail.com",
-      "courses": {
-        "35": {
-          "course_id": 35,
-          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
-          "total_activities": 16,
-          "completed_activities": 0,
-          "progress_pct": 0.0,
-          "is_completed": false,
-          "completed_date": "",
-          "activities": {
-            "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Anexo 2: Condición Subestándar": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Presentación Sistema de Gestión Ambiental": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Presentación Protección de recursos": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Evaluación: Inducción Protección de Recursos": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Presentacion de 5&#039;S contratistas": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Evaluación programa 5'S": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "¿ Tienes algo que reportar?": {
-              "status": "No finalizado",
-              "date": ""
-            }
-          }
-        }
-      }
-    },
-    "canasd232@gmail.com": {
-      "name": "Diego Estiben Cañas Garzon",
-      "email": "canasd232@gmail.com",
+    "canasd232@gmail.com / canasd131@gmail.com": {
+      "name": "DIEGO ESTIBEN CAÑAS GARZON",
+      "email": "canasd232@gmail.com / canasd131@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -28730,44 +28568,44 @@
               "date": "2026-12-04 19:57:17"
             },
             "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 20:06:09"
+              "status": "No finalizado",
+              "date": "2026-12-07 12:15:51"
             },
             "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 20:18:01"
+              "status": "No finalizado",
+              "date": "2026-12-07 12:15:51"
             },
             "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 20:25:51"
+              "status": "No finalizado",
+              "date": "2026-12-07 12:15:51"
             },
             "Presentación Protección de recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 20:31:25"
+              "status": "No finalizado",
+              "date": "2026-12-07 12:15:51"
             },
             "Evaluación: Inducción Protección de Recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 20:34:59"
+              "status": "No finalizado",
+              "date": "2026-12-07 12:15:51"
             },
             "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 20:46:19"
+              "status": "No finalizado",
+              "date": "2026-12-07 12:15:51"
             },
             "BPA Y BPM En la inocuidad alimentaria": {
               "status": "Finalizado",
               "date": "2026-12-04 20:47:12"
             },
             "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 20:51:16"
+              "status": "No finalizado",
+              "date": "2026-12-07 12:15:51"
             },
             "Presentacion de 5&#039;S contratistas": {
               "status": "Finalizado",
               "date": "2026-12-04 20:51:35"
             },
             "Evaluación programa 5'S": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 20:59:09"
+              "status": "No finalizado",
+              "date": "2026-12-07 12:15:51"
             },
             "¿ Tienes algo que reportar?": {
               "status": "Finalizado",
@@ -28777,26 +28615,26 @@
         }
       }
     },
-    "sergio.casallas@talsa.com.co": {
-      "name": "Sergio Alexander Casallas Poveda",
-      "email": "sergio.casallas@talsa.com.co",
+    "alcones2006@gmail.com": {
+      "name": "MANUEL ARTURO CARABUENA ALVARADO",
+      "email": "alcones2006@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 2,
-          "progress_pct": 12.5,
+          "completed_activities": 0,
+          "progress_pct": 0.0,
           "is_completed": false,
           "completed_date": "",
           "activities": {
             "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "Finalizado",
-              "date": "2026-12-02 16:46:31"
+              "status": "No finalizado",
+              "date": ""
             },
             "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-02 17:19:23"
+              "status": "No finalizado",
+              "date": ""
             },
             "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
               "status": "No finalizado",
@@ -28858,171 +28696,414 @@
         }
       }
     },
-    "paoflorez1999@gmail.com": {
-      "name": "Paula Nayibe Ciprian Florez",
-      "email": "paoflorez1999@gmail.com",
+    "guillogacg@gmail.com": {
+      "name": "GUILLERMO ALEJANDRO CASTIBLANCO GOMEZ",
+      "email": "guillogacg@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 8,
-          "progress_pct": 50.0,
-          "is_completed": true,
-          "completed_date": "2026-12-03 19:27:01",
+          "completed_activities": 0,
+          "progress_pct": 0.0,
+          "is_completed": false,
+          "completed_date": "",
           "activities": {
             "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "Finalizado",
-              "date": "2026-12-03 08:59:30"
+              "status": "No finalizado",
+              "date": ""
             },
             "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-03 09:16:41"
+              "status": "No finalizado",
+              "date": ""
             },
             "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-03 10:13:45"
+              "status": "No finalizado",
+              "date": ""
             },
             "Anexo 2: Condición Subestándar": {
-              "status": "Finalizado",
-              "date": "2026-12-03 10:14:11"
+              "status": "No finalizado",
+              "date": ""
             },
             "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
-              "status": "Finalizado",
-              "date": "2026-12-03 10:15:23"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 14:06:12"
+              "status": "No finalizado",
+              "date": ""
             },
             "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:32:45"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:42:03"
+              "status": "No finalizado",
+              "date": ""
             },
             "Presentación Protección de recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:46:28"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación: Inducción Protección de Recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 18:51:51"
+              "status": "No finalizado",
+              "date": ""
             },
             "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 19:09:32"
+              "status": "No finalizado",
+              "date": ""
             },
             "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "Finalizado",
-              "date": "2026-12-03 19:11:11"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 19:18:47"
+              "status": "No finalizado",
+              "date": ""
             },
             "Presentacion de 5&#039;S contratistas": {
-              "status": "Finalizado",
-              "date": "2026-12-03 19:19:02"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación programa 5'S": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 19:26:31"
+              "status": "No finalizado",
+              "date": ""
             },
             "¿ Tienes algo que reportar?": {
-              "status": "Finalizado",
-              "date": "2026-12-03 19:26:56"
+              "status": "No finalizado",
+              "date": ""
             }
           }
         }
       }
     },
-    "colmenaresw20@gmail.com": {
-      "name": "Wendy Jhoanna Colmenares Bocanegra",
-      "email": "colmenaresw20@gmail.com",
+    "luz.cordoba@co.g4s.com": {
+      "name": "Luz Angelica Cordoba Tabares",
+      "email": "luz.cordoba@co.g4s.com",
       "courses": {
         "35": {
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 8,
-          "progress_pct": 50.0,
-          "is_completed": true,
-          "completed_date": "2026-12-03 22:27:07",
+          "completed_activities": 0,
+          "progress_pct": 0.0,
+          "is_completed": false,
+          "completed_date": "",
           "activities": {
             "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "Finalizado",
-              "date": "2026-12-03 08:59:07"
+              "status": "No finalizado",
+              "date": ""
             },
             "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-03 09:19:31"
+              "status": "No finalizado",
+              "date": ""
             },
             "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-03 09:47:17"
+              "status": "No finalizado",
+              "date": ""
             },
             "Anexo 2: Condición Subestándar": {
-              "status": "Finalizado",
-              "date": "2026-12-03 13:54:17"
+              "status": "No finalizado",
+              "date": ""
             },
             "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
-              "status": "Finalizado",
-              "date": "2026-12-03 13:59:24"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 14:11:38"
+              "status": "No finalizado",
+              "date": ""
             },
             "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:33:57"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:42:11"
+              "status": "No finalizado",
+              "date": ""
             },
             "Presentación Protección de recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:49:24"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación: Inducción Protección de Recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:51:42"
+              "status": "No finalizado",
+              "date": ""
             },
             "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 22:11:25"
+              "status": "No finalizado",
+              "date": ""
             },
             "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "Finalizado",
-              "date": "2026-12-03 22:11:40"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 22:19:16"
+              "status": "No finalizado",
+              "date": ""
             },
             "Presentacion de 5&#039;S contratistas": {
-              "status": "Finalizado",
-              "date": "2026-12-03 22:19:37"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación programa 5'S": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 22:25:58"
+              "status": "No finalizado",
+              "date": ""
             },
             "¿ Tienes algo que reportar?": {
-              "status": "Finalizado",
-              "date": "2026-12-03 22:27:01"
+              "status": "No finalizado",
+              "date": ""
             }
           }
         }
       }
     },
-    "marco.diaz@talsa.com.co": {
-      "name": "Marco Antonio Diaz Bonilla",
-      "email": "marco.diaz@talsa.com.co",
+    "yamilecutavargas@gmail.com": {
+      "name": "Yamile Cuta Vargas",
+      "email": "yamilecutavargas@gmail.com",
+      "courses": {
+        "35": {
+          "course_id": 35,
+          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
+          "total_activities": 16,
+          "completed_activities": 0,
+          "progress_pct": 0.0,
+          "is_completed": false,
+          "completed_date": "",
+          "activities": {
+            "Contratista: ¡Bienvenid@ a Alianza Team!": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Lección 1. Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 2: Condición Subestándar": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentación Sistema de Gestión Ambiental": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentación Protección de recursos": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación: Inducción Protección de Recursos": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "BPA Y BPM En la inocuidad alimentaria": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentacion de 5&#039;S contratistas": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación programa 5'S": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "¿ Tienes algo que reportar?": {
+              "status": "No finalizado",
+              "date": ""
+            }
+          }
+        }
+      }
+    },
+    "elisabeth.escalante@co.g4s.com": {
+      "name": "Elisabeth Ecalante Gomez",
+      "email": "elisabeth.escalante@co.g4s.com",
+      "courses": {
+        "35": {
+          "course_id": 35,
+          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
+          "total_activities": 16,
+          "completed_activities": 0,
+          "progress_pct": 0.0,
+          "is_completed": false,
+          "completed_date": "",
+          "activities": {
+            "Contratista: ¡Bienvenid@ a Alianza Team!": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Lección 1. Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 2: Condición Subestándar": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentación Sistema de Gestión Ambiental": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentación Protección de recursos": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación: Inducción Protección de Recursos": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "BPA Y BPM En la inocuidad alimentaria": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentacion de 5&#039;S contratistas": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación programa 5'S": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "¿ Tienes algo que reportar?": {
+              "status": "No finalizado",
+              "date": ""
+            }
+          }
+        }
+      }
+    },
+    "iecingenieriatecvie10@gmail.com": {
+      "name": "DAVID ESPINOSA POVEDA",
+      "email": "iecingenieriatecvie10@gmail.com",
+      "courses": {
+        "35": {
+          "course_id": 35,
+          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
+          "total_activities": 16,
+          "completed_activities": 0,
+          "progress_pct": 0.0,
+          "is_completed": false,
+          "completed_date": "",
+          "activities": {
+            "Contratista: ¡Bienvenid@ a Alianza Team!": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Lección 1. Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 2: Condición Subestándar": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentación Sistema de Gestión Ambiental": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentación Protección de recursos": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación: Inducción Protección de Recursos": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "BPA Y BPM En la inocuidad alimentaria": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentacion de 5&#039;S contratistas": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación programa 5'S": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "¿ Tienes algo que reportar?": {
+              "status": "No finalizado",
+              "date": ""
+            }
+          }
+        }
+      }
+    },
+    "juliangarnicasanchez@gmail.com": {
+      "name": "OSCAR JULIAN GARNICA SANCHEZ",
+      "email": "juliangarnicasanchez@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -29182,9 +29263,9 @@
         }
       }
     },
-    "jose.lancheros@talsa.com.co": {
-      "name": "Jose Ferney Lancheros Toro",
-      "email": "jose.lancheros@talsa.com.co",
+    "iecingenieriaema@gmail.com": {
+      "name": "EDUARDO MOLINA ARIZA",
+      "email": "iecingenieriaema@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -29263,90 +29344,9 @@
         }
       }
     },
-    "asesor2biocontacto@gmail.com": {
-      "name": "Jose Abelardo Montañez Montañez",
-      "email": "asesor2biocontacto@gmail.com",
-      "courses": {
-        "35": {
-          "course_id": 35,
-          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
-          "total_activities": 16,
-          "completed_activities": 8,
-          "progress_pct": 50.0,
-          "is_completed": true,
-          "completed_date": "2026-11-25 20:07:59",
-          "activities": {
-            "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "Finalizado",
-              "date": "2026-11-25 17:21:13"
-            },
-            "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado",
-              "date": "2026-11-25 17:43:28"
-            },
-            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
-              "status": "Finalizado",
-              "date": "2026-11-25 18:00:18"
-            },
-            "Anexo 2: Condición Subestándar": {
-              "status": "Finalizado",
-              "date": "2026-11-25 18:10:16"
-            },
-            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
-              "status": "Finalizado",
-              "date": "2026-11-25 18:14:02"
-            },
-            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "No finalizado",
-              "date": "2026-12-01 10:05:55"
-            },
-            "Presentación Sistema de Gestión Ambiental": {
-              "status": "No finalizado",
-              "date": "2026-12-01 10:05:55"
-            },
-            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "No finalizado",
-              "date": "2026-12-01 10:05:55"
-            },
-            "Presentación Protección de recursos": {
-              "status": "No finalizado",
-              "date": "2026-12-01 10:05:55"
-            },
-            "Evaluación: Inducción Protección de Recursos": {
-              "status": "No finalizado",
-              "date": "2026-12-01 10:05:55"
-            },
-            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "No finalizado",
-              "date": "2026-12-01 10:05:55"
-            },
-            "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "Finalizado",
-              "date": "2026-11-25 19:22:44"
-            },
-            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "No finalizado",
-              "date": "2026-12-01 10:05:55"
-            },
-            "Presentacion de 5&#039;S contratistas": {
-              "status": "Finalizado",
-              "date": "2026-11-25 19:33:31"
-            },
-            "Evaluación programa 5'S": {
-              "status": "No finalizado",
-              "date": "2026-12-01 15:37:32"
-            },
-            "¿ Tienes algo que reportar?": {
-              "status": "Finalizado",
-              "date": "2026-11-25 20:07:50"
-            }
-          }
-        }
-      }
-    },
-    "jparadazambrano@gmail.com": {
-      "name": "JORGE ENRIQUE PARADA ZAMBRANO",
-      "email": "jparadazambrano@gmail.com",
+    "gomez.riri@hotmail.com": {
+      "name": "Leidy Johana Riaños Gomez",
+      "email": "Gomez.riri@hotmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -29425,333 +29425,9 @@
         }
       }
     },
-    "jhoncrespo30@gmail.com": {
-      "name": "JHON CARLOS PEÑA CRESPO",
-      "email": "jhoncrespo30@gmail.com",
-      "courses": {
-        "35": {
-          "course_id": 35,
-          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
-          "total_activities": 16,
-          "completed_activities": 5,
-          "progress_pct": 31.2,
-          "is_completed": false,
-          "completed_date": "",
-          "activities": {
-            "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "Finalizado",
-              "date": "2026-11-27 14:38:55"
-            },
-            "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado",
-              "date": "2026-11-27 14:51:06"
-            },
-            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
-              "status": "Finalizado",
-              "date": "2026-11-27 15:10:18"
-            },
-            "Anexo 2: Condición Subestándar": {
-              "status": "Finalizado",
-              "date": "2026-11-27 15:20:06"
-            },
-            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
-              "status": "Finalizado",
-              "date": "2026-11-27 15:25:17"
-            },
-            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "No finalizado",
-              "date": "1969-12-31 19:00:00"
-            },
-            "Presentación Sistema de Gestión Ambiental": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Presentación Protección de recursos": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Evaluación: Inducción Protección de Recursos": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Presentacion de 5&#039;S contratistas": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "Evaluación programa 5'S": {
-              "status": "No finalizado",
-              "date": ""
-            },
-            "¿ Tienes algo que reportar?": {
-              "status": "No finalizado",
-              "date": ""
-            }
-          }
-        }
-      }
-    },
-    "walter.prs27@gmail.com": {
-      "name": "Walter Sleider Poveda Rojas",
-      "email": "walter.prs27@gmail.com",
-      "courses": {
-        "35": {
-          "course_id": 35,
-          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
-          "total_activities": 16,
-          "completed_activities": 8,
-          "progress_pct": 50.0,
-          "is_completed": true,
-          "completed_date": "2026-12-01 11:43:04",
-          "activities": {
-            "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "Finalizado",
-              "date": "2026-11-30 16:52:22"
-            },
-            "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado",
-              "date": "2026-11-30 17:01:47"
-            },
-            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-01 10:12:16"
-            },
-            "Anexo 2: Condición Subestándar": {
-              "status": "Finalizado",
-              "date": "2026-12-01 10:12:23"
-            },
-            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
-              "status": "Finalizado",
-              "date": "2026-12-01 10:12:26"
-            },
-            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-01 10:29:40"
-            },
-            "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:06:27"
-            },
-            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-01 10:52:43"
-            },
-            "Presentación Protección de recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:05:13"
-            },
-            "Evaluación: Inducción Protección de Recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-01 11:14:38"
-            },
-            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado (no ha alcanzado la calificación de aprobado)",
-              "date": "2026-12-03 16:07:21"
-            },
-            "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "Finalizado",
-              "date": "2026-12-01 11:25:27"
-            },
-            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-01 11:32:31"
-            },
-            "Presentacion de 5&#039;S contratistas": {
-              "status": "Finalizado",
-              "date": "2026-12-01 11:32:52"
-            },
-            "Evaluación programa 5'S": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-01 11:42:54"
-            },
-            "¿ Tienes algo que reportar?": {
-              "status": "Finalizado",
-              "date": "2026-12-01 11:43:00"
-            }
-          }
-        }
-      }
-    },
-    "jaime.quevedo@talsa.com.co": {
-      "name": "Jaime Enrique Quevedo Rodriguez",
-      "email": "jaime.quevedo@talsa.com.co",
-      "courses": {
-        "35": {
-          "course_id": 35,
-          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
-          "total_activities": 16,
-          "completed_activities": 8,
-          "progress_pct": 50.0,
-          "is_completed": true,
-          "completed_date": "2026-12-04 16:47:35",
-          "activities": {
-            "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "Finalizado",
-              "date": "2026-12-02 16:35:53"
-            },
-            "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-02 16:56:30"
-            },
-            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-02 17:15:27"
-            },
-            "Anexo 2: Condición Subestándar": {
-              "status": "Finalizado",
-              "date": "2026-12-02 17:20:15"
-            },
-            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
-              "status": "Finalizado",
-              "date": "2026-12-02 17:24:16"
-            },
-            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 15:10:07"
-            },
-            "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 17:09:10"
-            },
-            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 15:10:22"
-            },
-            "Presentación Protección de recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 15:21:22"
-            },
-            "Evaluación: Inducción Protección de Recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 15:50:35"
-            },
-            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 16:22:22"
-            },
-            "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "Finalizado",
-              "date": "2026-12-04 16:23:27"
-            },
-            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 16:33:37"
-            },
-            "Presentacion de 5&#039;S contratistas": {
-              "status": "Finalizado",
-              "date": "2026-12-04 16:33:54"
-            },
-            "Evaluación programa 5'S": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-04 16:46:57"
-            },
-            "¿ Tienes algo que reportar?": {
-              "status": "Finalizado",
-              "date": "2026-12-04 16:47:26"
-            }
-          }
-        }
-      }
-    },
-    "erodriguezm2@ulagrancolombia.edu.com": {
-      "name": "Edwin David Rodríguez Monsalve",
-      "email": "erodriguezm2@ulagrancolombia.edu.com",
-      "courses": {
-        "35": {
-          "course_id": 35,
-          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
-          "total_activities": 16,
-          "completed_activities": 8,
-          "progress_pct": 50.0,
-          "is_completed": true,
-          "completed_date": "2026-11-30 17:33:02",
-          "activities": {
-            "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "Finalizado",
-              "date": "2026-11-30 14:07:45"
-            },
-            "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado",
-              "date": "2026-11-30 14:42:54"
-            },
-            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
-              "status": "Finalizado",
-              "date": "2026-11-30 15:05:03"
-            },
-            "Anexo 2: Condición Subestándar": {
-              "status": "Finalizado",
-              "date": "2026-11-30 15:11:14"
-            },
-            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
-              "status": "Finalizado",
-              "date": "2026-11-30 15:15:55"
-            },
-            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-11-30 15:34:31"
-            },
-            "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:06:27"
-            },
-            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-11-30 16:06:07"
-            },
-            "Presentación Protección de recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:05:13"
-            },
-            "Evaluación: Inducción Protección de Recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-11-30 16:36:43"
-            },
-            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:07:21"
-            },
-            "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "Finalizado",
-              "date": "2026-11-30 16:54:42"
-            },
-            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-11-30 17:12:13"
-            },
-            "Presentacion de 5&#039;S contratistas": {
-              "status": "Finalizado",
-              "date": "2026-11-30 17:14:36"
-            },
-            "Evaluación programa 5'S": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-11-30 17:30:58"
-            },
-            "¿ Tienes algo que reportar?": {
-              "status": "Finalizado",
-              "date": "2026-11-30 17:32:53"
-            }
-          }
-        }
-      }
-    },
-    "support@nanometrix.company": {
-      "name": "Jairo Rojas Giraldo",
-      "email": "support@nanometrix.company",
+    "jeyson1327@gmail.com": {
+      "name": "JEYSON DAVID RODRIGUEZ RODRIGUEZ",
+      "email": "jeyson1327@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -29830,9 +29506,9 @@
         }
       }
     },
-    "jrojasz@elorbe.la": {
-      "name": "Jhon Eduardo Rojas Zambrano",
-      "email": "jrojasz@elorbe.la",
+    "felipe-ym@hotmail.es": {
+      "name": "CARLOS ANDRES SANDOVAL ABRIL",
+      "email": "felipe-ym@hotmail.es",
       "courses": {
         "35": {
           "course_id": 35,
@@ -29911,9 +29587,9 @@
         }
       }
     },
-    "bog.nanometrix@gmail.com": {
-      "name": "Andres Fabian Rubio Ramirez",
-      "email": "Bog.nanometrix@gmail.com",
+    "oscarsier1@hotmail.com": {
+      "name": "OSCAR JAVIER SIERRA CARO",
+      "email": "OSCARSIER1@hotmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -29992,9 +29668,9 @@
         }
       }
     },
-    "michael.sanchez@talsa.com.co": {
-      "name": "Michael Steven Sanchez Castellanos",
-      "email": "michael.sanchez@talsa.com.co",
+    "kilosotodelarosa@gmail.com": {
+      "name": "AQUILINO SOTO DE LA ROSA",
+      "email": "kilosotodelarosa@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -30073,9 +29749,9 @@
         }
       }
     },
-    "katherine950801@gmail.com": {
-      "name": "Yineth Catherine Triviño Martínez",
-      "email": "katherine950801@gmail.com",
+    "tazlex0723@gmil.com": {
+      "name": "Alexander Soto Seleita",
+      "email": "tazlex0723@gmil.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -30154,9 +29830,9 @@
         }
       }
     },
-    "operacionproy@birdun.com.co": {
-      "name": "Zully Danicsa Trujillo Enríquez",
-      "email": "operacionproy@birdun.com.co",
+    "valerofreddy76@gmail.com": {
+      "name": "JOSE FREDY VALERO MONTENEGRO",
+      "email": "valerofreddy76@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
@@ -30235,82 +29911,244 @@
         }
       }
     },
-    "vasquitoseltipo@gmail.com": {
-      "name": "Jonathan Mauricio Vasquez Torres",
-      "email": "vasquitoseltipo@gmail.com",
+    "fabricianovargas67@gmail.com": {
+      "name": "Fabriciano Vargas Acuña",
+      "email": "fabricianovargas67@gmail.com",
       "courses": {
         "35": {
           "course_id": 35,
           "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
           "total_activities": 16,
-          "completed_activities": 8,
-          "progress_pct": 50.0,
-          "is_completed": true,
-          "completed_date": "2026-12-03 11:27:01",
+          "completed_activities": 0,
+          "progress_pct": 0.0,
+          "is_completed": false,
+          "completed_date": "",
           "activities": {
             "Contratista: ¡Bienvenid@ a Alianza Team!": {
-              "status": "Finalizado",
-              "date": "2026-12-03 09:02:26"
+              "status": "No finalizado",
+              "date": ""
             },
             "Lección 1. Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-03 09:04:45"
+              "status": "No finalizado",
+              "date": ""
             },
             "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
-              "status": "Finalizado",
-              "date": "2026-12-03 09:16:25"
+              "status": "No finalizado",
+              "date": ""
             },
             "Anexo 2: Condición Subestándar": {
-              "status": "Finalizado",
-              "date": "2026-12-03 09:18:33"
+              "status": "No finalizado",
+              "date": ""
             },
             "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
-              "status": "Finalizado",
-              "date": "2026-12-03 09:20:31"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación Inducción Seguridad y Salud en el Trabajo": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 09:35:52"
+              "status": "No finalizado",
+              "date": ""
             },
             "Presentación Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:06:27"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación: Inducción al Sistema de Gestión Ambiental": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 10:43:49"
+              "status": "No finalizado",
+              "date": ""
             },
             "Presentación Protección de recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:05:13"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación: Inducción Protección de Recursos": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 10:57:35"
+              "status": "No finalizado",
+              "date": ""
             },
             "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 16:07:21"
+              "status": "No finalizado",
+              "date": ""
             },
             "BPA Y BPM En la inocuidad alimentaria": {
-              "status": "Finalizado",
-              "date": "2026-12-03 11:07:12"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 11:18:09"
+              "status": "No finalizado",
+              "date": ""
             },
             "Presentacion de 5&#039;S contratistas": {
-              "status": "Finalizado",
-              "date": "2026-12-03 11:18:29"
+              "status": "No finalizado",
+              "date": ""
             },
             "Evaluación programa 5'S": {
-              "status": "Finalizado (ha alcanzado la califiación de aprobado)",
-              "date": "2026-12-03 11:26:18"
+              "status": "No finalizado",
+              "date": ""
             },
             "¿ Tienes algo que reportar?": {
-              "status": "Finalizado",
-              "date": "2026-12-03 11:26:41"
+              "status": "No finalizado",
+              "date": ""
+            }
+          }
+        }
+      }
+    },
+    "joseernestovelasquezmartinez@gmail.com": {
+      "name": "JOSE ERNESTO VELASQUEZ MARTINEZ",
+      "email": "Joseernestovelasquezmartinez@gmail.com",
+      "courses": {
+        "35": {
+          "course_id": 35,
+          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
+          "total_activities": 16,
+          "completed_activities": 0,
+          "progress_pct": 0.0,
+          "is_completed": false,
+          "completed_date": "",
+          "activities": {
+            "Contratista: ¡Bienvenid@ a Alianza Team!": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Lección 1. Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 2: Condición Subestándar": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentación Sistema de Gestión Ambiental": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentación Protección de recursos": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación: Inducción Protección de Recursos": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "BPA Y BPM En la inocuidad alimentaria": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentacion de 5&#039;S contratistas": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación programa 5'S": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "¿ Tienes algo que reportar?": {
+              "status": "No finalizado",
+              "date": ""
+            }
+          }
+        }
+      }
+    },
+    "julioverdugo14@hotmail.com": {
+      "name": "HECTOR VERDUGO PEREZ",
+      "email": "julioverdugo14@hotmail.com",
+      "courses": {
+        "35": {
+          "course_id": 35,
+          "course_name": "Inducción Corporativa Contratistas 2026 (Nuevo)",
+          "total_activities": 16,
+          "completed_activities": 0,
+          "progress_pct": 0.0,
+          "is_completed": false,
+          "completed_date": "",
+          "activities": {
+            "Contratista: ¡Bienvenid@ a Alianza Team!": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Lección 1. Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 1: Identifica los peligros en tu lugar de trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 2: Condición Subestándar": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Anexo 3: Simulacro de Incendio en &quot;Los Simpsons&quot;": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Inducción Seguridad y Salud en el Trabajo": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentación Sistema de Gestión Ambiental": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación: Inducción al Sistema de Gestión Ambiental": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentación Protección de recursos": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación: Inducción Protección de Recursos": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Fundamentos Básicos de Buenas Prácticas de Manufactura e Inocuidad": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "BPA Y BPM En la inocuidad alimentaria": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación Fundamentos Básicos de BPM e Inocuidad": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Presentacion de 5&#039;S contratistas": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "Evaluación programa 5'S": {
+              "status": "No finalizado",
+              "date": ""
+            },
+            "¿ Tienes algo que reportar?": {
+              "status": "No finalizado",
+              "date": ""
             }
           }
         }
